@@ -17,7 +17,6 @@ import random
 import time
 from dataclasses import dataclass, field
 from datetime import datetime
-from typing import Any
 
 import pandas as pd
 import plotly.express as px
